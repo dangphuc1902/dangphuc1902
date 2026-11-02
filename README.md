@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Phúc 👋
 
-<!--
-**dangphuc1902/dangphuc1902** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer in Ho Chi Minh City with ~3 years of experience, split between **realtime game servers in C++** and **Java/Spring Boot microservices**.
 
-Here are some ideas to get you started:
+At work I build and maintain server-side systems for mobile MOBA/MMORPG games: room-based battle servers, matchmaking, realtime state sync, leaderboards and hero statistics, using C++11, gRPC/Protobuf, Redis and MySQL on Linux. Outside work I build Java backends to go deeper on distributed-system topics: concurrency control, service-to-service communication and event-driven design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use**
+
+- **Languages:** C++11, Java 21, SQL
+- **Backend:** Spring Boot, Spring Security, Spring Cloud (Gateway, Eureka, Config), JPA/Hibernate, gRPC, Protocol Buffers, WebSocket
+- **Data & messaging:** MySQL, PostgreSQL, Redis, Kafka, RabbitMQ, Flyway
+- **Infra & tooling:** Linux, Docker, Docker Compose, GitHub Actions, Testcontainers, JUnit 5
+
+**Selected projects**
+
+| Project | What it shows |
+|---|---|
+| [meeting-room-booking](https://github.com/dangphuc1902/meeting-room-booking) | Booking API that prevents double-booking at the database level (PostgreSQL `EXCLUDE` constraint), plus JWT/RBAC, RFC 7807 errors and Testcontainers integration tests |
+| [fpm-2025-backend](https://github.com/dangphuc1902/fpm-2025-backend) | Personal-finance platform built as Spring Cloud microservices: API Gateway, Eureka, gRPC between services, Kafka/RabbitMQ events, Redis caching, per-service CI |
+| [snake_game](https://github.com/dangphuc1902/snake_game) | Server-authoritative multiplayer game over WebSocket: fixed-tick game loop on virtual threads, event bus, buff/food systems, Redis sorted-set leaderboard |
+
+📫 [LinkedIn](https://www.linkedin.com/in/phucdang1902) · ✉️ Email: phuctrong1902@gmail.com
