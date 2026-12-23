@@ -16,7 +16,8 @@ At work I build and maintain server-side systems for mobile MOBA/MMORPG games: r
 | Project | What it shows |
 |---|---|
 | [meeting-room-booking](https://github.com/dangphuc1902/meeting-room-booking) | Booking API that prevents double-booking at the database level (PostgreSQL `EXCLUDE` constraint), plus JWT/RBAC, RFC 7807 errors and Testcontainers integration tests |
-| [fpm-2025-backend](https://github.com/dangphuc1902/fpm-2025-backend) | Personal-finance platform built as Spring Cloud microservices: API Gateway, Eureka, gRPC between services, Kafka/RabbitMQ events, Redis caching, per-service CI |
+| [hu-nha-microservices](https://github.com/dangphuc1902/hu-nha-microservices) | Java backend showcase for a personal finance platform built with Spring Boot microservices. |
+| [Hũ Nhà Offline on TestFlight](https://testflight.apple.com/join/gfhtBdNX) | Offline household finance app for iOS. |
 | [snake_game](https://github.com/dangphuc1902/snake_game) | Server-authoritative multiplayer game over WebSocket: fixed-tick game loop on virtual threads, event bus, buff/food systems, Redis sorted-set leaderboard |
 
 📫 [LinkedIn](https://www.linkedin.com/in/phucdang1902) · ✉️ Email: phuctrong1902@gmail.com
