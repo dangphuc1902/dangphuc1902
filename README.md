@@ -1,8 +1,8 @@
 ### Hi, I'm Phúc 👋
 
-Backend developer in Ho Chi Minh City with ~3 years of experience, split between **realtime game servers in C++** and **Java/Spring Boot microservices**.
+I’m a **Java Backend Developer** based in Ho Chi Minh City with **3+ years of backend experience**. I build **REST APIs and microservices with Java and Spring Boot**, with a focus on reliable data access and event-driven systems.
 
-At work I build and maintain server-side systems for mobile MOBA/MMORPG games: room-based battle servers, matchmaking, realtime state sync, leaderboards and hero statistics, using C++11, gRPC/Protobuf, Redis and MySQL on Linux. Outside work I build Java backends to go deeper on distributed-system topics: concurrency control, service-to-service communication and event-driven design.
+I’ve taken Spring Boot services from development through launch and live operations, and I’ve also built and maintained **C++11 game servers**. Outside work, I built **FPM**, a Java microservices platform for personal finance, and **Hũ Nhà Offline**, a household finance app for iOS.
 
 **Tech I use**
 
